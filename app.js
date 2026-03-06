@@ -1,3 +1,4 @@
+// eslint-disable-next-line no-console
 require('dotenv').config();
 
 const express = require('express');
@@ -28,7 +29,6 @@ app.use('/api/seller', sellerRoutes);
 // mount product APIs
 app.use('/api/products', productRoutes);
 
-const PORT = process.env.PORT || 6000;
-// eslint-disable-next-line no-console
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+const PORT = process.env.PORT;
 
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
